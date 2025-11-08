@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Fondo circular -->
+  <circle cx="90" cy="90" r="85" fill="url(#logoGrad)" />
+  
+  <!-- Texto TIC's -->
+  <text x="90" y="100" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="white" text-anchor="middle">TIC's</text>
+  
+  <!-- Año -->
+  <text x="90" y="125" font-family="Arial, sans-serif" font-size="20" fill="white" text-anchor="middle" opacity="0.9">2025</text>
+  
+  <!-- Icono de código -->
+  <text x="90" y="55" font-size="26" text-anchor="middle">💻</text>
+</svg>
